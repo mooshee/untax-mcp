@@ -1,5 +1,7 @@
 # Untax MCP & Agent Plugin (`v0.4.4`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mooshee-untax-mcp-1167d442/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mooshee-untax-mcp-1167d442)
+
 [![Untax MCP server quality and maintenance on Glama](https://glama.ai/mcp/servers/mooshee/untax-mcp/badges/score.svg)](https://glama.ai/mcp/servers/mooshee/untax-mcp)
 
 Research county property assessments, compare available records, and prepare a free private veteran review PDF from a saved review you select. Missing facts stay visible. A draft does not establish eligibility or authorize filing.
